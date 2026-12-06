@@ -26,7 +26,7 @@
 ARG PHP_VERSION=8.4
 
 # Composer version (copied from the official composer image at build time).
-ARG COMPOSER_VERSION=2.11.1
+ARG COMPOSER_VERSION=2.11.3
 
 # The root package has no git history inside the build context, so Composer
 # cannot infer a version. Passing it explicitly is what makes

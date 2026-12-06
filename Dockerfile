@@ -19,7 +19,7 @@
 ARG PHP_VERSION=8.5.12
 
 # Composer version (copied from the official composer image at build time).
-ARG COMPOSER_VERSION=2.11.1
+ARG COMPOSER_VERSION=2.11.3
 
 # Node version (copied from the official node image at build time). PHPUnit
 # cannot execute JavaScript, so the search ranking assertions run in the Node
